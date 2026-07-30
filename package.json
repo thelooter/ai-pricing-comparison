@@ -43,5 +43,11 @@
     "supabase": "^2.20.5",
     "tailwindcss": "^4.0.17",
     "typescript": "^5.8.2"
+  },
+  "pnpm": {
+    "overrides": {
+      "tar@<7.5.19": ">=7.5.19",
+      "sharp@<0.35.0": ">=0.35.0"
+    }
   }
 }
